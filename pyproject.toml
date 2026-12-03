@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ouaf-cma-analyzer"
+version = "0.1.0"
+description = "CMA Bundle Dependency & Impact Analyzer for Oracle Utilities (CC&B, MDM, C2M, CCS, DAM)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Open Source Contributor"}
+]
+keywords = ["oracle-utilities", "ouaf", "ccb", "mdm", "c2m", "ccs", "cma", "migration"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+ouaf-cma-analyzer = "ouaf_cma_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
